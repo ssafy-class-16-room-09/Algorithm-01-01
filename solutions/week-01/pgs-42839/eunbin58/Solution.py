@@ -1,4 +1,4 @@
-#먼저 모든 조합을 다 구해야함
+#먼저 모든 순열을 다 구해야함
 #이때 앞에가 0이 되는건 빼고, 그리고 중복도 빼고 set으로 만들자
 #이 후에 해당 수가 소수인지 구하는 것을 작성
 
@@ -9,7 +9,7 @@ def solution(numbers):
     result=[]
     s=set()
     
-    #모든 조합을 구해요
+    #모든 순열을 구해요
     def permutation():
         if result:
             count=''
