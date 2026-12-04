@@ -58,7 +58,7 @@ git switch -c solve/week-01-swea-1859-내아이디
 mkdir -p solutions/week-01/swea-1859/내아이디
 
 # 4. 생성한 폴더에 문제 풀이 코드 Solution.java 또는 Solution.py를 추가 후 커밋
-git add . && git commit -m "solve: SWEA 1859 백만 장자 프로젝트"
+git add . && git commit -m "solve: pgs 42885 구명보트"
 
 # 5. 내 브랜치를 깃허브로 푸시
 git push -u origin HEAD
